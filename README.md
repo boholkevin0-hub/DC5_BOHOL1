@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Lab 1 answers
+
+1. In Next.js 16, `params` is a promise, so we await it before reading values such as a route slug.
+2. `loading.tsx` shows while a route segment is loading; `error.tsx` shows when an uncaught error happens in that segment's children.
+3. `error.tsx` must start with `"use client"` because Next.js error boundaries need client-side behavior for recovery actions like `retry`.
+
 ## Getting Started
 
 First, run the development server:
