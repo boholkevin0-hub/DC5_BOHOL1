@@ -2,16 +2,16 @@
 
 export default function ProjectsError({
   error,
-  retry,
+  reset,
 }: {
   error: Error & { digest?: string };
-  retry: () => void;
+  reset: () => void;
 }) {
   return (
     <main>
       <h1>Something went wrong with this project</h1>
       <p>{error.message}</p>
-      <button onClick={() => retry()}>Try again</button>
+      <button onClick={() => reset()}>Try again</button>
     </main>
   );
 }

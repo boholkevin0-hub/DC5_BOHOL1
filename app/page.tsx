@@ -1,13 +1,13 @@
 import Link from "next/link";
+
 export default function Home() {
   return (
     <main>
       <h1>I am Kevin Bohol</h1>
 
       <p>
-        usa ka IT student nga interested
-        in learning programming and web development.
-        I enjoy creating simple websites and projects.
+        usa ka IT student nga interested in learning programming and web
+        development. I enjoy creating simple websites and projects.
       </p>
 
       <Link

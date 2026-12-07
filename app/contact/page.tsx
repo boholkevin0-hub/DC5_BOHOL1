@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export const metadata = {
   title: "Projects | Kevin Bohol",
 };
@@ -19,6 +21,15 @@ export default function ProjectsPage() {
           <p>{project.description}</p>
         </div>
       ))}
+
+      <div className="mt-8">
+        <Link className="button" href="mailto:kevin@example.com">
+          Send an email
+        </Link>
+        <Link className="button secondary" href="/projects">
+          Back to projects
+        </Link>
+      </div>
     </main>
   );
 }
