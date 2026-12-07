@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Projects | Jv Limocon",
+  title: "Projects | Kevin Bohol",
 };
 
 const projects = [

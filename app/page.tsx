@@ -2,7 +2,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main>
-      <h1>I am John Viel Limocon</h1>
+      <h1>I am Kevin Bohol</h1>
 
       <p>
         usa ka IT student nga interested
